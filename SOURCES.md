@@ -48,8 +48,60 @@ Rule of thumb: tell the story from the **paper itself**, not from a news article
 - **Caution:** bioRxiv (ecology and evolution sections).
 - Watch for: one animal or a single video being presented as "this species can do X".
 
+## More places where real papers live
+
+Preprint servers beyond arXiv, bioRxiv and medRxiv. All are **Caution** (not yet peer-reviewed):
+
+- **ChemRxiv** for chemistry and materials.
+- **PsyArXiv** for psychology and the brain.
+- **EarthArXiv** for earth, climate and planetary science.
+- **Research Square** for many fields. Some papers here are also under review at a journal; check for a "published version" link.
+
+Search and discovery tools (they point to papers, they are not the source):
+
+- **Semantic Scholar** and **Google Scholar**: see who cites a paper. Lots of citations from other researchers is a good sign.
+- **Europe PMC**: like PubMed, but also links preprints to their published versions and to any public reviews.
+- **NASA ADS**: the search engine for astronomy papers.
+- **Hugging Face Papers** (huggingface.co/papers): daily AI papers, picked and voted on by the AI research community, with links to code and models. Popular is not the same as correct, but a good place to spot what researchers are talking about. (The old Papers with Code site was shut down by Meta in July 2025 and now points here.)
+- **alphaXiv**: arXiv papers with a comment section where readers, sometimes the authors, discuss them line by line.
+
+## Where scientists actually discuss and check papers
+
+- **OpenReview**: for many AI conferences (ICLR especially) the reviews are public. Read them to see what other experts doubted about a paper. This is gold for the "but is it true?" part of a story.
+- **eLife reviewed preprints**: eLife publishes the peer reviews and an editor's assessment alongside each paper, with labels for how important and how solid the evidence is.
+- **Sciety** and **Review Commons**: collect public reviews of biology preprints.
+- **PubPeer**: scientists comment on published papers, often pointing out problems. If a paper has a busy PubPeer thread, check it before telling the story.
+- **Retraction Watch**: tracks retracted and corrected papers.
+- **Nature "News & Views"** and **Science "Perspectives"**: short pieces where an outside expert explains a new paper and what it does and doesn't show. Best "explain it to me" source there is.
+- **Quanta Magazine** and **The Conversation** (articles written by the researchers themselves): good explainers. Still finder only for facts.
+
+## AI companies: research and engineering blogs
+
+Frontier labs often publish first on their own sites. These are real primary sources, but they are **self-reported**: the company is grading its own work. Treat as **Good** when the post links a paper, code, or clear numbers with how they were measured, and say "according to the company" when telling it. Treat product launch posts as **Finder only**.
+
+Worth tracking:
+
+- **Anthropic**: Research (anthropic.com/research) and Engineering (anthropic.com/engineering). Example: "Migrating our Messages API to Rust" (Nov 2026), on why per-request overhead in Python became costly at scale and how they checked the Rust version matched the old one.
+- **OpenAI**: Research index (openai.com/research).
+- **Google DeepMind** (deepmind.google) and **Google Research** blog (research.google/blog).
+- **Meta AI / FAIR**: research publications (ai.meta.com/research).
+- **NVIDIA**: Technical Blog (developer.nvidia.com/blog) and NVIDIA Research.
+- **Microsoft Research** blog, **Apple Machine Learning Research** (machinelearning.apple.com).
+- **Ai2** (Allen Institute for AI): non-profit, releases open models, data and papers.
+- **Hugging Face** blog: open-source models and how-to deep dives.
+
+## Engineering decisions ("why did they build it that way?")
+
+For stories like "why move from Python to Rust", the best sources are write-ups by the engineers who did it, and peer-reviewed systems conferences.
+
+- **Peer-reviewed:** USENIX conferences (OSDI, NSDI, ATC), ACM SOSP, and **ACM Queue** (practitioner articles, reviewed by an editorial board).
+- **Company engineering blogs with a track record of detailed write-ups:** Anthropic Engineering, Cloudflare blog, Netflix TechBlog, Discord engineering, Dropbox Tech, Figma engineering, Stripe engineering. Several have written about moving hot code to Rust or Go and why.
+- How to judge one: good posts give the problem, the numbers before and after, what else they tried, and what it cost them. Be wary of posts that only show the win.
+- Caution when telling it: companies rarely publish what failed, so these show one side. Say "here's what they say worked for them", not "Rust is always faster".
+
 ## Avoid entirely
 
+- Rewrites of a primary source by aggregators, Medium "AI news" publications, LinkedIn posts and YouTube summaries. For the Rust story above, for example, dozens of sites rewrote Anthropic's post; go to the original.
 - Journals on predatory-publisher watch lists, or ones that publish anything for a fee with no real review.
 - Retracted papers. Check Retraction Watch or the journal page if a finding seems too good.
 - Content farms, "study says" listicles, and social media posts with no link to a paper.
